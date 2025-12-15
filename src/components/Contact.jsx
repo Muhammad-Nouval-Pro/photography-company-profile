@@ -17,8 +17,8 @@ export default function Contact() {
         <Reveal from="up">
           <SectionTitle
             kicker="CONTACT"
-            title="Yuk kerja bareng."
-            desc="Isi form untuk booking. (Ini UI saja—kalau mau kirim ke WhatsApp/Email, nanti kita sambungkan.)"
+            title="Mari wujudkan momen terbaik Anda.."
+            desc="Hubungi kami untuk diskusi kebutuhan fotografi Anda—mulai dari wedding, portrait, hingga brand dan event."
           />
         </Reveal>
 
